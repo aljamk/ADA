@@ -1,15 +1,15 @@
 """Robert's coo for notifications: a real pigeon, cut from a public domain recording.
 
-Source: "Dove cooing" by mary905, public domain (pdsounds.org), on Wikimedia Commons:
-https://commons.wikimedia.org/wiki/File:Dove_cooing.ogg
+Source: "Ringeltaube (ruft)", a wood pigeon (Columba palumbus) by Sleepytomcat (Jens Kraglund),
+public domain, on Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Ringeltaube_(ruft).ogg
 No attribution is required; it is credited in the README anyway.
 
-The recording (7.9 s) holds three coo phrases. We keep the first two (1.0-4.95 s), fade the edges
+The recording (8.6 s) opens with a loud noise and then the call. We keep the call (2.2-6.7 s), fade the edges
 and normalise it, then write public/golob-hru.wav and the Android notification sound
 android/app/src/main/res/raw/golob_hru.wav.
 
 The .ogg has to be decoded to a 22.05 kHz mono 16-bit WAV first (any audio tool, or Chrome's
-decodeAudioData). Then:  python scripts/build_hru.py path/to/dove_cooing.wav
+decodeAudioData). Then:  python scripts/build_hru.py path/to/ringeltaube.wav
 """
 import math
 import shutil
@@ -17,7 +17,7 @@ import struct
 import sys
 import wave
 
-START, END = 1.0, 4.95  # seconds kept from the recording
+START, END = 2.2, 6.7  # seconds kept from the recording
 FADE_IN, FADE_OUT = 0.03, 0.25
 PEAK = 0.89  # about -1 dBFS
 
