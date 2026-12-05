@@ -4,7 +4,8 @@ Source: "Ringeltaube (ruft)", a wood pigeon (Columba palumbus) by Sleepytomcat (
 public domain, on Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Ringeltaube_(ruft).ogg
 No attribution is required; it is credited in the README anyway.
 
-The recording (8.6 s) opens with a loud noise and then the call. We keep the call (2.2-6.7 s), fade the edges
+The recording (8.6 s) opens with a loud noise and then the call. We keep its first 3 s (2.42-5.45 s), up to the
+pause after the fourth syllable, fade the edges
 and normalise it, then write public/golob-hru.wav and the Android notification sound
 android/app/src/main/res/raw/golob_hru.wav.
 
@@ -17,8 +18,8 @@ import struct
 import sys
 import wave
 
-START, END = 2.2, 6.7  # seconds kept from the recording
-FADE_IN, FADE_OUT = 0.03, 0.25
+START, END = 2.42, 5.45  # seconds kept from the recording
+FADE_IN, FADE_OUT = 0.03, 0.05  # short fade-out: the cut ends right after the last syllable
 PEAK = 0.89  # about -1 dBFS
 
 

@@ -226,7 +226,7 @@ const hours24 = current && fc ? next24(fc, current.from) : []
     <div className={`splash ${splash}`} aria-hidden="true">
       <Golob2D size={150} className="splash-golob" />
       <p className="splash-name">Kaj dihaš?</p>
-      <p className="splash-line">Zrak v Ljubljani. Veš, kdaj ven.</p>
+      <p className="splash-line">Zrak v Ljubljani.</p>
     </div>
   )
 
