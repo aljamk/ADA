@@ -45,8 +45,6 @@ export default function Onboarding({ onDone, initial = [] }: { onDone: (p: Profi
       <div>
         <p className="t-title">
           Zrak v Ljubljani.
-          <br />
-          Veš, kdaj ven.
         </p>
         <p className="t-body t-2" style={{ marginTop: 8 }}>
           Jasen pogled na zrak
